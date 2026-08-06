@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./JobDescription.css";
+import "../styles/JobDescription.css";
 
 function JobDescription() {
   const [jobDescription, setJobDescription] = useState("");

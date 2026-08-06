@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./UploadResume.css";
+import "../styles/UploadResume.css";
 
 function UploadResume() {
   const [file, setFile] = useState(null);

@@ -1,4 +1,4 @@
-import "./AnalyzeButton.css";
+import "../styles/AnalyzeButton.css";
 
 function AnalyzeButton() {
 
