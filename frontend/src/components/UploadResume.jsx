@@ -1,11 +1,28 @@
-import "../styles/UploadResume.css";
+import { useState } from "react";
+import "./UploadResume.css";
 
 function UploadResume() {
-  return (
-    <section className="upload-card">
-      <h2>Upload Resume</h2>
+  const [file, setFile] = useState(null);
 
-      <input type="file" />
+  const handleFileChange = (e) => {
+    setFile(e.target.files[0]);
+  };
+
+  return (
+    <section className="upload-section">
+      <h2>Upload Your Resume</h2>
+
+      <input
+        type="file"
+        accept=".pdf"
+        onChange={handleFileChange}
+      />
+
+      {file && (
+        <p className="file-name">
+          Selected File: {file.name}
+        </p>
+      )}
     </section>
   );
 }

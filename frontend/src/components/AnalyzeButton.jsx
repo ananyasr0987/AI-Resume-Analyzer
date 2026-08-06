@@ -1,12 +1,17 @@
-import "../styles/AnalyzeButton.css";
+import "./AnalyzeButton.css";
 
 function AnalyzeButton() {
+
+  const handleAnalyze = () => {
+    alert("Resume analysis will be added in Day 5!");
+  };
+
   return (
-    <section className="button-section">
-      <button className="analyze-btn">
+    <div className="analyze-container">
+      <button onClick={handleAnalyze}>
         Analyze Resume
       </button>
-    </section>
+    </div>
   );
 }
 

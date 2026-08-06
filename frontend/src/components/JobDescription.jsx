@@ -1,13 +1,21 @@
-import "../styles/JobDescription.css";
+import { useState } from "react";
+import "./JobDescription.css";
 
 function JobDescription() {
+  const [jobDescription, setJobDescription] = useState("");
+
   return (
-    <section className="job-card">
-      <h2>Job Description</h2>
+    <section className="job-section">
+      <h2>Paste Job Description</h2>
 
       <textarea
         placeholder="Paste the job description here..."
-      ></textarea>
+        rows="10"
+        value={jobDescription}
+        onChange={(e) => setJobDescription(e.target.value)}
+      />
+
+      <p>Characters: {jobDescription.length}</p>
     </section>
   );
 }

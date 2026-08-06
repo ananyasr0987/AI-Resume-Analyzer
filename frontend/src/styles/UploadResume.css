@@ -1,17 +1,23 @@
-.upload-card {
-  width: 70%;
+.upload-section {
+  width: 80%;
   margin: 40px auto;
   padding: 30px;
   background: white;
   border-radius: 10px;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
   text-align: center;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
 }
 
-.upload-card h2 {
+.upload-section h2 {
   margin-bottom: 20px;
 }
 
-.upload-card input {
-  font-size: 16px;
+.upload-section input {
+  padding: 10px;
+}
+
+.file-name {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
 }

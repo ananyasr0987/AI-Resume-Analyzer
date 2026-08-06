@@ -1,20 +1,19 @@
-.button-section {
+.analyze-container {
   text-align: center;
   margin: 40px 0;
 }
 
-.analyze-btn {
+.analyze-container button {
   background-color: #2563eb;
   color: white;
-  padding: 15px 40px;
   border: none;
-  border-radius: 8px;
+  padding: 14px 35px;
   font-size: 18px;
+  border-radius: 8px;
   cursor: pointer;
-  transition: 0.3s;
+  transition: background-color 0.3s;
 }
 
-.analyze-btn:hover {
+.analyze-container button:hover {
   background-color: #1d4ed8;
-  transform: scale(1.05);
 }

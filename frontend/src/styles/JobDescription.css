@@ -1,23 +1,29 @@
-.job-card {
-  width: 70%;
+.job-section {
+  width: 80%;
   margin: 40px auto;
   padding: 30px;
   background: white;
   border-radius: 10px;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
 }
 
-.job-card h2 {
-  text-align: center;
+.job-section h2 {
   margin-bottom: 20px;
+  text-align: center;
 }
 
-.job-card textarea {
+.job-section textarea {
   width: 100%;
-  height: 180px;
-  padding: 15px;
-  font-size: 16px;
+  padding: 12px;
   border: 1px solid #ccc;
   border-radius: 8px;
   resize: vertical;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.job-section p {
+  margin-top: 10px;
+  text-align: right;
+  color: #555;
 }
