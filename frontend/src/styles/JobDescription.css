@@ -1,29 +1,32 @@
-.job-section {
+.job-description {
+  background-color: white;
   width: 80%;
+  max-width: 700px;
   margin: 40px auto;
-  padding: 30px;
-  background: white;
-  border-radius: 10px;
-  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
-.job-section h2 {
-  margin-bottom: 20px;
+.job-description h2 {
   text-align: center;
+  font-size: 28px;
+  color: #1e293b;
+  margin-bottom: 25px;
 }
 
-.job-section textarea {
+.job-description textarea {
   width: 100%;
-  padding: 12px;
-  border: 1px solid #ccc;
+  height: 180px;
+  padding: 15px;
+  border: 2px solid #d1d5db;
   border-radius: 8px;
-  resize: vertical;
   font-size: 16px;
+  resize: none;
+  outline: none;
   box-sizing: border-box;
 }
 
-.job-section p {
-  margin-top: 10px;
-  text-align: right;
-  color: #555;
+.job-description textarea:focus {
+  border-color: #2563eb;
 }

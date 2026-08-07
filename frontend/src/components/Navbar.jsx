@@ -3,7 +3,7 @@ import "../styles/Navbar.css";
 function Navbar() {
   return (
     <nav className="navbar">
-      <h1 className="logo">AI Resume Analyzer</h1>
+      <h2>AI Resume Analyzer</h2>
 
       <ul className="nav-links">
         <li>Home</li>
